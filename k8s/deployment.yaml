@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: k8sapp
-          image: pramod6739/k8sapp:v2
+          image: pramod6739/k8sapp:v3
           ports:
             - containerPort: 8080
           imagePullPolicy: Always
