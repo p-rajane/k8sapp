@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: k8sapp
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: k8sapp
+  template:
+    metadata:
+      labels:
+        app: k8sapp
+    spec:
+      containers:
+        - name: k8sapp
+          image: pramod6739/k8sapp:v2
+          ports:
+            - containerPort: 8080
+          imagePullPolicy: Always
